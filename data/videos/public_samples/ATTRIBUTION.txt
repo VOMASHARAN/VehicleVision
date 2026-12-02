@@ -1,0 +1,14 @@
+Title: Traffic on bridge at night.webm
+Creator: YouTube user Editor
+Source: Wikimedia Commons
+https://commons.wikimedia.org/wiki/File:Traffic_on_bridge_at_night.webm
+
+Original source:
+https://www.youtube.com/watch?v=sSfgai4YLIs
+
+License: Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+
+Use: VehicleVision computer vision testing.
+Any distributed annotated derivative must include appropriate
+credit and indicate that changes were made.

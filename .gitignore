@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.idea/
+.vscode/
+data/videos/**
+!data/videos/.gitkeep
+models/**
+!models/.gitkeep
+outputs/**
+!outputs/.gitkeep
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# VehicleVision runtime data
+data/uploads/
+outputs/jobs/
+outputs/tracking_test/
+outputs/tracking_test_classfix/
+outputs/full_video_tracking/
+*.part
+__pycache__/
